@@ -1,7 +1,9 @@
-## Hello. I am _theDiamondy1!_
+# Hello. I am _theDiamondy1!_
 
 I'm currently learning C#, but am also planning to learn C++ or the MonoGame framework in C#
+
 I am not a very experienced developer and don't expect me to make the most organized or efficient code.
+
 Not many people see my repositories, so if you do, please check it out and you're more than welcome to submit an issue or pull request.
 
 I'm also working on my own OCR "model" from scratch.
