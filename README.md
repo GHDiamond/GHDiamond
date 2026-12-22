@@ -6,9 +6,6 @@ I am not a very experienced developer and don't expect me to make the most organ
 
 Not many people see my repositories, so if you do, please check it out and you're more than welcome to submit an issue or pull request.
 
-
-> I'm also working on my own OCR "model" from scratch.
-
 <!--
 **GHDiamond/GHDiamond** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
